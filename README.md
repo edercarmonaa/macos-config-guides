@@ -34,7 +34,7 @@ La documentación se organiza por categoría técnica, mediante procedimientos p
 
 | ID | Guía | Descripción |
 |---|---|---|
-| 01 | [Inventario de infraestructura macOS desde Terminal](guides/system/01-macos-infrastructure-inventory.md) | Identificación de las características del equipo y recopilación de información del sistema desde la línea de comandos. |
+| 01 | [Inventario de infraestructura macOS desde Terminal](guides/system/01-guia-tecnica-inventario-infraestructura-macos.md) | Identificación de las características del equipo y recopilación de información del sistema desde la línea de comandos. |
 
 ### Estado de la documentación
 
